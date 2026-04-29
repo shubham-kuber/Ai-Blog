@@ -45,6 +45,12 @@ img, svg {
   text-transform: uppercase;
 }
 
+.branch-label {
+  margin: 6px 0 0;
+  color: #8f9bb3;
+  font-size: 0.78rem;
+}
+
 .site-nav {
   display: flex;
   gap: 22px;
@@ -55,6 +61,65 @@ img, svg {
   color: #4a5260;
   text-decoration: none;
   font-size: 0.95rem;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.search-form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #fff;
+  border: 1px solid #d8dde8;
+  border-radius: 999px;
+  padding: 8px 12px;
+}
+
+.search-form input {
+  border: none;
+  outline: none;
+  font-size: 0.95rem;
+  min-width: 180px;
+  background: transparent;
+  color: #111218;
+}
+
+.search-form button {
+  border: none;
+  border-radius: 999px;
+  padding: 10px 16px;
+  background: #111218;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0 0;
+}
+
+.filter {
+  border: 1px solid #d8dde8;
+  background: #fff;
+  color: #4a5260;
+  border-radius: 999px;
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.filter.active,
+.filter:hover {
+  background: #111218;
+  color: #fff;
+  border-color: transparent;
 }
 
 .hero {
@@ -119,6 +184,11 @@ h1 {
   background: #fff;
   color: #111218;
   border-color: #d8dde8;
+}
+
+.button.small {
+  padding: 12px 18px;
+  font-size: 0.95rem;
 }
 
 .hero-meta {
